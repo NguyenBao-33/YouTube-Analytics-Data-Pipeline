@@ -18,10 +18,10 @@ Pipeline thu thập dữ liệu kênh YouTube của các nghệ sĩ Việt Nam s
 
 ```text
 Youtube-pipeline/
-├── channels/
-│   └── channel_id.json          # Cache thông tin kênh đã lấy (tự động tạo)
+├── channels/(tự động tạo)
+│   └── channel_id.json          # Cache thông tin kênh đã lấy 
 ├── logs/
-│   └── pipeline.log             # File log mặc định (tự động tạo)
+│   └── pipeline.log             # File log mặc định 
 ├── src/
 │   ├── Http_Client.py           # HTTP session wrapper
 │   ├── YoutubeConfig.py         # Cấu hình API, đường dẫn & danh sách VN_SINGER
@@ -30,6 +30,6 @@ Youtube-pipeline/
 │   ├── test_channels_extractor.py
 │   ├── test_main.py
 │   └── test_youtube_config.py
-├── main.py                      # Điểm chạy chính (CLI + logging)
-├── .env                         # Chứa YOUTUBE_API_KEY (không commit lên git)
+├── main.py                      # Điểm chạy chính 
+├── .env                         # Chứa YOUTUBE_API_KEY 
 └── README.md
